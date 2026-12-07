@@ -2,7 +2,7 @@
 
 **How many copies reveal extensive extractable work when the energy histogram is exactly thermal?** Consider a battery of $`n`$ equal-gap spins. Each supplied copy is stationary, and its excitation count has the calibrated Gibbs distribution. The state can still be far from passive because the energy measurement cannot resolve its spectrum within a degenerate sector.
 
-Let $`t`$ be the Gibbs excitation probability, $`w`$ the promised work per spin, and $`q=t-w`$. For fixed $`0<w<t\leq 1/2`$, write $`V_n(q)`$ for the number of computational basis states with at most $`\lfloor qn\rfloor`$ excitations. The task is to distinguish any passive calibrated state from a calibrated state with ergotropy at least $`wn`$, with bounded error.
+Let $`t`$ be the Gibbs excitation probability, $`w`$ the promised work per spin, and $`q=t-w`$. For fixed $`0\lt w\lt t\leq 1/2`$, write $`V_n(q)`$ for the number of computational basis states with at most $`\lfloor qn\rfloor`$ excitations. The task is to distinguish any passive calibrated state from a calibrated state with ergotropy at least $`wn`$, with bounded error.
 
 | Data and measurement access | Optimal battery-copy count |
 |---|---:|
