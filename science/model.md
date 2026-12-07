@@ -9,19 +9,19 @@ An energy measurement sorts a spin battery into sectors. It reveals how many spi
 The battery has $`n`$ spins with common unit gap. Let $`H=\sum_{i=1}^n |1\rangle\langle1|_i`$, let $`\Pi_j`$ project on energy $`j`$, and let $`D_j=\binom nj`$. Fix a Gibbs excitation probability $`t\in(0,1/2]`$ and a work density $`w\in(0,t)`$. Then
 
 ```math
-p_j=\operatorname{tr}(\Pi_j\rho)=\binom nj t^j(1-t)^{n-j},
+p_j=\mathrm{tr}(\Pi_j\rho)=\binom nj t^j(1-t)^{n-j},
 \qquad
 \rho=\bigoplus_{j=0}^n p_j\rho_j ,
 ```
 
-where each $`\rho_j`$ is a density operator on its shell. This expression encodes two assumptions: $`[\rho,H]=0`$ and exact Gibbs calibration of the energy outcomes. It fixes $`\operatorname{tr}(H\rho)=nt`$ for every state considered. The bath temperature for a unit gap is specified by inverse temperature $`\beta=\log((1-t)/t)`$. Here $`t=1/2`$ is infinite temperature.
+where each $`\rho_j`$ is a density operator on its shell. This expression encodes two assumptions: $`[\rho,H]=0`$ and exact Gibbs calibration of the energy outcomes. It fixes $`\mathrm{tr}(H\rho)=nt`$ for every state considered. The bath temperature for a unit gap is specified by inverse temperature $`\beta=\log((1-t)/t)`$. Here $`t=1/2`$ is infinite temperature.
 
 One unknown $`\rho`$ is held fixed and the receiver is supplied independent copies $`\rho^{\otimes m}`$. It must decide between a passive calibrated state and a calibrated state of ergotropy at least $`wn`$. The error must be at most $`1/3`$ for each state in the promise. The null includes the known Gibbs state $`\bigoplus_j p_j I_{D_j}/D_j`$. The receiver knows $`H,t,w`$. In the quantum regime it can make any joint measurement. In the known-basis regime there is a supplied common resolving basis within the shells and the promise restricts every state to be diagonal in that basis.
 
-**Ergotropy** is $`\mathcal W(\rho)=\operatorname{tr}(H\rho)-E_{\mathrm{pas}}(\rho)`$, with
+**Ergotropy** is $`\mathcal W(\rho)=\mathrm{tr}(H\rho)-E_{\mathrm{pas}}(\rho)`$, with
 
 ```math
-E_{\mathrm{pas}}(\rho)=\min_U\operatorname{tr}(HU\rho U^\dagger)
+E_{\mathrm{pas}}(\rho)=\min_U\mathrm{tr}(HU\rho U^\dagger)
 =\sum_{i=1}^{2^n} E_i\lambda_i.
 ```
 

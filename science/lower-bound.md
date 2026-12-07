@@ -16,7 +16,7 @@ r_j=\min\!\left(D_j,\max\!\left\{1,\left\lfloor
 In each shell draw an independent Haar-random projector $`P_j`$ of rank $`r_j`$, and use $`\rho_j=P_j/r_j`$. Including the shell factor $`p_j`$ preserves the calibration exactly. For sufficiently large $`n`$,
 
 ```math
-\operatorname{rank}\rho=\sum_j r_j\le V/2+n+1\le V.
+\mathrm{rank}\rho=\sum_j r_j\le V/2+n+1\le V.
 ```
 
 Consequently every draw has passive energy at most $`\lfloor (t-w)n\rfloor`$ and obeys the high-work promise. On active shells, where $`r_j\lt D_j`$, the integer rounding ensures $`r_j\ge V p_j^{2/3}/(4A)`$. This follows from $`\max(1,\lfloor x\rfloor)\ge x/2`$ for all nonnegative $`x`$.
@@ -56,7 +56,7 @@ Z=\sum_{j:\,r_j\lt D_j}\frac{m_j(m_j-1)}{2r_j^2}.
 For $`Z\le 1`$ the conditional total variation is at most a constant times $`\sqrt Z`$ by the triangle inequality and the chi-square bound on total variation. For larger $`Z`$ the same upper bound follows from total variation at most one. Averaging with Jensen's inequality and using $`\mathbb E[m_j(m_j-1)]=m(m-1)p_j^2`$ gives
 
 ```math
-\operatorname{TV}
+\mathrm{TV}
 \le C m\left(\sum_{j:\,r_j\lt D_j}\frac{p_j^2}{r_j^2}\right)^{1/2}
 \le C' m \frac{A^{3/2}}{V}.
 ```

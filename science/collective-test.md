@@ -6,7 +6,7 @@ The test uses the fact that sufficiently low passive energy requires concentrati
 
 ## A purity gap forced by work
 
-Let $`J`$ be the retained energy shells, $`\Pi_J=\sum_{j\in J}\Pi_j`$, and $`\sigma=\Pi_J\rho\Pi_J`$. This is a subnormalized operator and the test does not rescale it. Write $`L=\lfloor qn\rfloor+2`$ and $`\delta=1-\operatorname{tr}\sigma`$.
+Let $`J`$ be the retained energy shells, $`\Pi_J=\sum_{j\in J}\Pi_j`$, and $`\sigma=\Pi_J\rho\Pi_J`$. This is a subnormalized operator and the test does not rescale it. Write $`L=\lfloor qn\rfloor+2`$ and $`\delta=1-\mathrm{tr}\sigma`$.
 
 Under the high-work promise the passive energy of $`\rho`$ is at most $`qn`$. Deleting eigenvalues from a nonnegative ordered list and padding with zeros decreases each ordered entry. The retained operator therefore has passive energy at most $`qn`$, using the same sorted assignment. For its sorted spectrum $`\lambda_i^\sigma`$,
 
@@ -18,7 +18,7 @@ Under the high-work promise the passive energy of $`\rho`$ is at most $`qn`$. De
 For $`J=\{0,\ldots,n\}`$ one has $`\delta=0`$. The positive-temperature [retained band](temperature.md) instead has $`L\delta=o(1)`$. By Cauchy–Schwarz,
 
 ```math
-\operatorname{tr}(\sigma^2)
+\mathrm{tr}(\sigma^2)
 \ge \frac{(1-L\delta)^2}{\sum_{j\lt L}D_j(L-j)^2}
 \ge \frac{c_q}{V_n(q)}
 ```
@@ -36,11 +36,11 @@ B_{ab}=S_{ab}\sum_{j\in J}\Pi_j^{(a)}\Pi_j^{(b)},
 \qquad M=\binom m2 ,
 ```
 
-where $`S_{ab}`$ swaps the two complete battery copies. The two factors in $`B_{ab}`$ commute. Let $`P=\operatorname{tr}\sigma^2`$, $`T=\operatorname{tr}\sigma^3`$, and $`s_2=\sum_{j\in J}p_j^2`$. Each $`B_{ab}`$ has expectation $`P`$ and squared expectation in the sense $`\langle B_{ab}^2\rangle=s_2`$. Disjoint pairs give product expectation $`P^2`$. If the pairs have one index in common, the projectors require all three energies to agree in $`J`$. The product of swaps is a three-cycle and gives expectation $`T`$ by the permutation trace identity. There are $`6\binom m3`$ ordered overlapping pairs. Thus measuring the single summed observable gives
+where $`S_{ab}`$ swaps the two complete battery copies. The two factors in $`B_{ab}`$ commute. Let $`P=\mathrm{tr}\sigma^2`$, $`T=\mathrm{tr}\sigma^3`$, and $`s_2=\sum_{j\in J}p_j^2`$. Each $`B_{ab}`$ has expectation $`P`$ and squared expectation in the sense $`\langle B_{ab}^2\rangle=s_2`$. Disjoint pairs give product expectation $`P^2`$. If the pairs have one index in common, the projectors require all three energies to agree in $`J`$. The product of swaps is a three-cycle and gives expectation $`T`$ by the permutation trace identity. There are $`6\binom m3`$ ordered overlapping pairs. Thus measuring the single summed observable gives
 
 ```math
 \mathbb E\widehat P=P,\qquad
-\operatorname{Var}(\widehat P)
+\mathrm{Var}(\widehat P)
 =\frac{M(s_2-P^2)+6\binom m3(T-P^2)}{M^2}.
 ```
 

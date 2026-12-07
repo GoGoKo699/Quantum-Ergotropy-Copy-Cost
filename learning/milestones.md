@@ -114,7 +114,7 @@ The single anchor is John Watrous's *The Theory of Quantum Information* (2018). 
 
 **Central question.** How can an observable reveal a spectral moment without knowing the eigenbasis?
 
-**Understanding target.** Derive $`\operatorname{Tr}(F\rho^{\otimes2})=\operatorname{Tr}(\rho^2)`$ for the swap $`F`$. Recognize a three-cycle expectation as $`\operatorname{Tr}(\rho^3)`$.
+**Understanding target.** Derive $`\mathrm{Tr}(F\rho^{\otimes2})=\mathrm{Tr}(\rho^2)`$ for the swap $`F`$. Recognize a three-cycle expectation as $`\mathrm{Tr}(\rho^3)`$.
 
 **Prerequisites.** M01 and M03.
 

@@ -6,7 +6,7 @@ Assume every state in the promise is diagonal in a supplied common basis that re
 
 ## A collision receiver
 
-For each input copy, read its basis string. In the $`m`$-copy record count pairs with the same string in a retained energy shell and normalize by $`\binom m2`$. Use all shells at infinite temperature or the [retained band](temperature.md) for general fixed $`t`$. The count has mean $`P=\operatorname{tr}\sigma^2`$. The variance calculation in the [collective test](collective-test.md) applies with the pair second moment equal to $`P`$, since the pair event is an indicator. Its variance is $`O(P/m^2+P^{3/2}/m)`$.
+For each input copy, read its basis string. In the $`m`$-copy record count pairs with the same string in a retained energy shell and normalize by $`\binom m2`$. Use all shells at infinite temperature or the [retained band](temperature.md) for general fixed $`t`$. The count has mean $`P=\mathrm{tr}\sigma^2`$. The variance calculation in the [collective test](collective-test.md) applies with the pair second moment equal to $`P`$, since the pair event is an indicator. Its variance is $`O(P/m^2+P^{3/2}/m)`$.
 
 If the work is at least $`wn`$, the [passive-energy bound](collective-test.md#a-purity-gap-forced-by-work) gives $`P\ge c_q/V_n(q)`$. A passive state has $`P=o(1/V_n(q))`$. The threshold $`c_q/(2V_n(q))`$ gives a bounded-error test with
 

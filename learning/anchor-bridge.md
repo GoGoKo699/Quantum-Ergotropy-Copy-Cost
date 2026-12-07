@@ -20,7 +20,7 @@ Watrous supplies these tools. The [collective test](../science/collective-test.m
 
 The battery consists of $`n`$ spins with one common unit energy gap. Its register has dimension $`2^n`$. With $`m`$ independent preparations, the joint state is $`\rho^{\otimes m}`$. In the permutation examples in Watrous's chapter 7, each permuted register here is a whole battery.
 
-Let $`P_j`$ project onto all configurations of energy $`j`$. Stationarity makes the state block diagonal in these sectors. The Born rule gives $`p_j=\operatorname{Tr}(P_j\rho)`$, while the normalized conditional state is $`\rho_j=P_j\rho P_j/p_j`$. Calibration gives the numbers $`p_j`$. A degenerate sector can support many distinct conditional states at the same $`p_j`$.
+Let $`P_j`$ project onto all configurations of energy $`j`$. Stationarity makes the state block diagonal in these sectors. The Born rule gives $`p_j=\mathrm{Tr}(P_j\rho)`$, while the normalized conditional state is $`\rho_j=P_j\rho P_j/p_j`$. Calibration gives the numbers $`p_j`$. A degenerate sector can support many distinct conditional states at the same $`p_j`$.
 
 Ergotropy is the mean energy decrease obtainable by a global unitary. To find it, compare the original energy with the passive energy. A unitary preserves the eigenvalues of the whole battery. Its optimal reassignment puts them in decreasing order against increasing energies, including their multiplicities. The resulting energy depends on the whole spectral list, even when the original distribution of energy outcomes is fixed.
 
@@ -34,7 +34,7 @@ In the basis ordered by energies $`(0,1,1,2)`$, take the two states with diagona
 
 Both yield energy probabilities $`(1/4,1/2,1/4)`$ and mean energy $`1`$. The pure conditional state of $`\rho`$ in the energy-one sector accounts for its eigenvalue $`1/2`$. Place this eigenvalue at energy zero and the two eigenvalues $`1/4`$ at energy one. The passive energy becomes $`1/2`$, so the work is $`1/2`$. For $`\tau`$, the eigenvalues are already flat and the work is zero.
 
-An energy-only measurement gives the same data on both states. A swap of two independent batteries has expectation $`\operatorname{Tr}(\rho^2)`$. In the two-spin example this quantity is $`3/8`$ on $`\rho`$ and $`1/4`$ on $`\tau`$. Because the state is stationary, pairs in different sectors give zero contribution to the expectation. The collective test uses that fact to reduce variance.
+An energy-only measurement gives the same data on both states. A swap of two independent batteries has expectation $`\mathrm{Tr}(\rho^2)`$. In the two-spin example this quantity is $`3/8`$ on $`\rho`$ and $`1/4`$ on $`\tau`$. Because the state is stationary, pairs in different sectors give zero contribution to the expectation. The collective test uses that fact to reduce variance.
 
 ## Follow the resource through the proof
 
