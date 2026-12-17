@@ -1,12 +1,13 @@
 # Quantum Ergotropy Copy Cost
 
-> Sharp copy complexity for detecting extensive ergotropy in stationary, exactly energy-calibrated spin batteries.
+> Sharp copy complexity for detecting extensive ergotropy in exactly energy-calibrated spin batteries, with a sharp extension from stationarity to coherent energy groups.
 
 ## Science
 
 - [Model and theorems](science/model.md) — Single-battery ergotropy, passive null and exact Gibbs shell calibration.
 - [Collective upper bound](science/collective-test.md) — Passive-energy purity gap, equal-energy swap sum, variance and the Schur readout.
 - [Quantum lower bound](science/lower-bound.md) — Calibrated rank allocation, Schur–Weyl sufficiency and conditional Plancherel comparison.
+- [Coherence-width theorem](science/coherence-groups.md) — Sharp interpolation at infinite temperature, groupwise swap moments, exact shellwise calibration restoration and many-copy distance bound.
 - [Known-basis comparison](science/known-basis.md) — Classical collision upper and lower bounds within a supplied eigenbasis.
 - [Temperature and calibration](science/temperature.md) — Tail truncation and the composite passive null at fixed positive temperature.
 - [Attribution](references/RELATED_WORK.md) — Prior work on ergotropy and quantum spectrum testing.
@@ -17,4 +18,4 @@
 - [Thirty milestones](learning/milestones.md) — Prerequisites and proof narrative.
 - [Finite checks](verification/README.md) — Local reproduction and what each calculation establishes.
 
-The resource is supplied copies of one fixed unknown state. The measurement may be collective. Energy measurements report shell labels, while the known-basis model reveals a resolving microstate within the shell. Positive work below the promise threshold has no decision guarantee.
+The resource is supplied copies of one fixed unknown state. The measurement may be collective. Energy measurements report shell labels, while the stationary known-basis model reveals a resolving microstate within the shell. The coherence-width receiver reads only known groups to preserve their allowed internal coherence; the extension does not assume stationarity or claim the positive-temperature nonstationary law. Positive work below the promise threshold has no decision guarantee.

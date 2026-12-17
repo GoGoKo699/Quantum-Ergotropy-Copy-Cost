@@ -292,17 +292,17 @@ The single anchor is John Watrous's *The Theory of Quantum Information* (2018). 
 
 **Canonical sources.** [Collective lower bound](../science/lower-bound.md).
 
-### M24 Match the collective costs
+### M24 Match the collective costs and group-width crossover
 
 **Central question.** What determines the exponential and polynomial factors of the optimal copy count?
 
-**Understanding target.** Combine the masked-swap upper bound with the calibrated random-subspace converse. Identify the exponential factor from the low-energy count and the polynomial improvement from the spread of the occupied energy sectors.
+**Understanding target.** Combine the masked-swap upper bound with the calibrated random-subspace converse. Identify the exponential factor from the low-energy count and the polynomial improvement from the spread of the occupied energy sectors. In the infinite-temperature coherence-group model, replace the fine labels by known contiguous groups and understand how the group collision probability changes the variance.
 
 **Prerequisites.** M08, M18 and M23.
 
-**Conceptual connection.** A constructive test and a worst-case impossibility establish the same scale under the fixed work and temperature promise.
+**Conceptual connection.** A constructive test and a worst-case impossibility establish the same scale under the fixed work and temperature promise. In the group model, widening the coherent blocks removes the stationary polynomial advantage once groups span the typical energy spread.
 
-**Canonical sources.** [Science model](../science/model.md), [Collective test](../science/collective-test.md) and [Collective lower bound](../science/lower-bound.md).
+**Canonical sources.** [Science model](../science/model.md), [Collective test](../science/collective-test.md), [Collective lower bound](../science/lower-bound.md) and [Coherence-width law](../science/coherence-groups.md).
 
 ### M25 Resolved microstate collisions
 
@@ -368,10 +368,10 @@ The single anchor is John Watrous's *The Theory of Quantum Information* (2018). 
 
 **Central question.** What can a fully calibrated experiment infer about stored work, at which cost?
 
-**Understanding target.** State the exact decision promise and the two copy-complexity laws. Explain why the energy histogram carries zero distinguishing information, how the same-sector statistic finds a work-implied signal, and why hidden subspaces require the collective scale.
+**Understanding target.** State the exact decision promise, the two stationary copy-complexity laws and the infinite-temperature grouped-coherence law. Explain why the energy histogram carries zero distinguishing information, how groupwise swaps find the work-implied signal, and why the hidden-subspace construction must restore finer shell calibration. Explain how filtering preserves rank and why the purification-overlap bound must be small on the complete tensor product, not merely on one battery.
 
 **Prerequisites.** M13, M24 and M27–M29.
 
-**Conceptual connection.** The result connects thermodynamic state counting, quantum spectral access and optimal statistical inference in one calibrated model.
+**Conceptual connection.** The result connects thermodynamic state counting, quantum spectral access and optimal statistical inference in one calibrated model. A supplied resolving basis and a promise of stationarity are different physical resources. The broader coherence-width result retains the same work promise but not the same statistical cost.
 
-**Canonical sources.** [Science model](../science/model.md), [Collective test](../science/collective-test.md), [Collective lower bound](../science/lower-bound.md), [Known-basis comparison](../science/known-basis.md) and [Positive temperature](../science/temperature.md).
+**Canonical sources.** [Science model](../science/model.md), [Collective test](../science/collective-test.md), [Collective lower bound](../science/lower-bound.md), [Known-basis comparison](../science/known-basis.md), [Positive temperature](../science/temperature.md) and [Coherence-width law](../science/coherence-groups.md).

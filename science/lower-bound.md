@@ -1,6 +1,6 @@
 # A converse from calibrated random subspaces
 
-[Model](model.md) · [Collective test](collective-test.md) · [Known basis](known-basis.md)
+[Model](model.md) · [Collective test](collective-test.md) · [Known basis](known-basis.md) · [Coherence-width law](coherence-groups.md)
 
 A lower bound must allow the receiver to learn from correlations across copies of the same unknown state. We construct a distribution over high-work states, draw once, then supply as many copies of that draw as the receiver requests. The average alternative is compared to the fixed Gibbs null.
 
@@ -64,3 +64,5 @@ For $`Z\le 1`$ the conditional total variation is at most a constant times $`\sq
 The choice of rank proportional to $`p_j^{2/3}`$ makes the summand before normalization proportional to $`p_j^{2/3}`$ as well. For fixed $`t`$, the binomial probabilities obey $`p_j\le C_t n^{-1/2}\exp(-c_t(j-nt)^2/n)`$. On a fixed interval about $`t`$ away from the endpoints this follows from Stirling's estimate and the quadratic bound on binary relative entropy. Outside that interval an exponential tail bound absorbs the missing factor $`n^{-1/2}`$ by reducing the Gaussian exponent constant. Summing the Gaussian envelope for $`p_j^{2/3}`$ gives $`A=O_t(n^{1/6})`$.
 
 For $`m\le c_{t,w}V n^{-1/4}`$ with sufficiently small constant, the trace distance between the averaged alternative and the Gibbs null is strictly below $`1/3`$. With equal priors the minimum average error is then strictly above $`1/3`$. A test succeeding on every state in the promise would also succeed on these averages, which is impossible. This proves the converse even for a single measurement on all charged copies.
+
+For the [coherence-width extension](coherence-groups.md#converse-repair-the-calibration-without-paying-a-statistical-price) at infinite temperature, one cannot simply replace individual energy shells with larger groups: the resulting random projectors need not preserve the finer calibrated energy histogram. A shellwise filter and a quantitative purification-overlap argument restore the exact histogram without compromising indistinguishability or the rank-based work guarantee.

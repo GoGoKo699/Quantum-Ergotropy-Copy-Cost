@@ -1,6 +1,6 @@
 # A collective test using equal-energy swaps
 
-[Model](model.md) · [Positive temperature](temperature.md) · [Converse](lower-bound.md) · [Known basis](known-basis.md)
+[Model](model.md) · [Positive temperature](temperature.md) · [Converse](lower-bound.md) · [Known basis](known-basis.md) · [Coherence-width law](coherence-groups.md)
 
 The test uses the fact that sufficiently low passive energy requires concentration of eigenweight in a low-energy part of the spectrum. A sum of swaps amplifies that concentration. Restricting the sum to equal-energy pairs reduces its variance because most pairs fall in different shells.
 
@@ -51,3 +51,5 @@ The upper bound on variance is $`O(s_2/m^2+P^{3/2}/m)`$ because $`T\leq P^{3/2}`
 All summands commute with the individual energy labels. First project each copy onto its energy shell. Conditional on the labels, copies of the same retained shell form a group. The sum of transpositions on that group is central in its permutation algebra. Weak Schur sampling reads the Young diagram of that group's joint Schur–Weyl sector. For a diagram $`\lambda`$, the transposition class sum has eigenvalue $`\sum_{(i,k)\in\lambda}(k-i)`$. Add these eigenvalues over groups in $`J`$ and divide by $`M`$. This implements the spectral statistic on the supplied state. The pairs are terms of a single joint observable rather than measurements that independently consume two fresh copies apiece.
 
 The physical test performs $`m`$ energy projections, uses coherent access within each retained group for the collective Schur measurement, and outputs one decision. Copies outside the retained band still contribute to the charged count and the normalization $`M`$. The bound permits group size up to $`m`$ and uses measured labels to choose the groups. It specifies the collective observable and its copy cost. Gate count, maximal coherent batch size needed by an optimal implementation, and extraction control are separate resource questions.
+
+The [coherence-width theorem](coherence-groups.md#achievability) at infinite temperature uses the same observable and moment identity with known group projections in place of the finer energy-shell projections, thereby retaining coherence within a group. It changes the pair-overlap noise term rather than the clipping-based purity signal.

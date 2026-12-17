@@ -1,6 +1,6 @@
 # Energy calibration and extractable work
 
-[Repository guide](../README.md) · [Collective test](collective-test.md) · [Converse](lower-bound.md) · [Known basis](known-basis.md) · [Positive temperature](temperature.md)
+[Repository guide](../README.md) · [Collective test](collective-test.md) · [Converse](lower-bound.md) · [Known basis](known-basis.md) · [Positive temperature](temperature.md) · [Coherence-width law](coherence-groups.md)
 
 An energy measurement sorts a spin battery into sectors. It reveals how many spins are excited but leaves the state within each sector unresolved. A cyclic global unitary can subsequently rearrange individual eigenvalues across sectors. Its potential to decrease mean energy depends on that unresolved spectrum.
 
@@ -41,6 +41,16 @@ V_n(q)=\Theta_q\!\left(\frac{2^{n h_2(q)}}{\sqrt n}\right),
 Every energy-only record has the same law under both hypotheses. Copies offer evidence through purity and spectral statistics within the shells. At any fixed calibration, the lower-bound states retain all $`p_j`$ while confining the total rank to $`V_n(q)`$. If a state has rank at most this number, its eigenvalues can all be placed at energies at most $`\lfloor qn\rfloor`$. Its work is at least $`wn`$ even though the source histogram is unchanged.
 
 As a simple finite example, for four spins at $`t=1/2`$, concentrate each shell's probability on one vector within that shell. The nonzero eigenvalues are $`6/16,4/16,4/16,1/16,1/16`$. They fit exactly into the one ground state and four states at energy one. The passive energy is $`10/16`$ and the mean source energy is two, so the state has ergotropy $`11/8`$. Its energy-only outcome probabilities equal those of the maximally mixed state.
+
+## Relaxing stationarity at infinite temperature
+
+The [coherence-width theorem](coherence-groups.md) keeps all energy-shell probabilities fixed at $`p_j=D_j/2^n`$, but permits arbitrary coherence between energy shells within each known consecutive group of $`b`$ shells. The state is block diagonal across groups, not necessarily across individual shells. For fixed $`w\in(0,1/2)`$ and all $`1\le b\le n+1`$, including widths depending on $`n`$, the sharp collective copy cost is
+
+```math
+\Theta_w\!\left(V_n(1/2-w)\min\{1,\sqrt b\,n^{-1/4}\}\right).
+```
+
+The groupwise spectral statistic preserves coherence within the groups. In the matching converse, shellwise filtering of Haar alternatives restores all calibrated probabilities while preserving total rank; the correction vanishes in trace distance even for the charged number of copies. The result concerns the same ergotropy and error promise and recovers the stationary case at $`b=1`$. A single group yields the unrestricted-coherence result. The stationary positive-temperature and known-basis results above retain their original assumptions.
 
 ## Interpretation
 
