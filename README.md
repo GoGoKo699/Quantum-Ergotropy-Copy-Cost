@@ -1,39 +1,28 @@
 # Quantum Ergotropy Copy Cost
 
-**How many copies reveal extensive extractable work when the energy histogram is exactly thermal?** Consider a battery of $`n`$ equal-gap spins. Every supplied copy has an excitation count with the calibrated Gibbs distribution. Begin with stationary batteries, then allow coherence between energy shells. The state can still be far from passive because the energy measurement cannot resolve its spectrum within a degenerate sector.
+**How many copies reveal extractable work hidden behind a thermal energy histogram?** Allowing coherence across a thermal width of energy shells already makes the worst case as hard as allowing unrestricted coherence. A receiver using two different sets of energy windows attains the optimal copy cost even when no partition preserves every coherent pair.
 
-Let $`t`$ be the Gibbs excitation probability, $`w`$ the promised work per spin, and $`q=t-w`$. For stationary batteries with fixed $`0\lt w\lt t\leq 1/2`$, write $`V_n(q)`$ for the number of computational basis states with at most $`\lfloor qn\rfloor`$ excitations. The task is to distinguish any passive calibrated state from a calibrated state with ergotropy at least $`wn`$, with bounded error.
+Take $`n`$ equal-gap spins with a binomial Gibbs excitation distribution of known parameter $`t`$. Given independent copies of the same unknown state, distinguish passivity from ergotropy at least $`wn`$ with worst-case error at most $`1/3`$. Fix $`0\lt w\lt t\le1/2`$. Write $`V`$ for the number of basis states with at most $`\lfloor n(t-w)\rfloor`$ excitations.
 
-| Data and measurement access | Optimal battery-copy count |
-|---|---:|
-| Energy histogram only | The outcome laws coincide |
-| Arbitrary collective measurements | $`\Theta_{t,w}\!\left(V_n(q)n^{-1/4}\right)`$ |
-| Known within-sector diagonal basis | $`\Theta_{t,w}\!\left(\sqrt{V_n(q)}\right)`$ |
-
-The collective count is
+If coherent pairs of shells are separated by fewer than $`b`$ energy steps, the [optimal collective copy cost](science/banded-coherence.md) is
 
 ```math
-\Theta_{t,w}\!\left(\frac{2^{n h_2(q)}}{n^{3/4}}\right),
-\qquad q=t-w,
+\Theta_{t,w}\bigl(V\min\{1,\sqrt b\,n^{-1/4}\}\bigr).
 ```
 
-where $`h_2`$ is binary entropy. The test measures energy sectors, then uses the sum of swaps between copies in the same sector to estimate a purity statistic. The converse puts random low-rank subspaces inside the energy sectors while retaining every calibrated energy probability. The known-basis comparison isolates the cost of unknown eigenvectors within those sectors.
-
-## What if the battery is not stationary?
-
-At infinite temperature, partition the ordered energy shells into known consecutive groups of $`b`$ shells, permitting arbitrary coherence within each group but no coherence across groups. Keep the exact original energy histogram and the same work promise. The optimal collective copy cost is
-
-```math
-\Theta_w\!\left(V_n(1/2-w)\min\{1,\sqrt b\,n^{-1/4}\}\right).
-```
-
-| Coherence promise | Optimal collective copy scale at infinite temperature |
+| What the tester knows or measures | Optimal order in battery copies |
 |---|---:|
-| Stationary: one shell per group | $`V_n(1/2-w)n^{-1/4}`$ |
-| Width $`b`$ up to order $`\sqrt n`$ | $`V_n(1/2-w)\sqrt b\,n^{-1/4}`$ |
-| Width of order $`\sqrt n`$ or larger, including unrestricted coherence | $`V_n(1/2-w)`$ |
+| Only the exactly calibrated energy outcomes | Indistinguishable |
+| Stationary battery, supplied diagonal basis within each shell | $`\sqrt V`$ |
+| Stationary battery, unknown basis | $`Vn^{-1/4}`$ |
+| Coherence width $`b\le\sqrt n`$, unknown basis | $`V\sqrt b\,n^{-1/4}`$ |
+| Width $`b\ge\sqrt n`$, including unrestricted coherence | $`V`$ |
 
-Read the group without resolving its individual energy shells, then perform the within-group Schur statistic. The matching converse corrects the energy histograms of groupwise Haar-random low-rank batteries exactly. It retains their rank, and the correction is statistically negligible even on the required exponentially many copies. Exact stationarity therefore saves a factor of order $`n^{1/4}`$ compared with unrestricted coherence even though energy measurements alone cannot distinguish either pair of hypotheses.
+**How the test works.** High work forces a large purity after retaining the typical energy region. Split the copies into two batches. Measure coarse energy windows on each, shifting the boundaries by half a window for the second batch. Every allowed pair in the retained region survives in at least one batch. Within each window measure a sum of swaps by Schur sampling and report high work if either batch crosses the threshold.
+
+**Why the cost is necessary.** A family of low-rank batteries uses a common hidden reference for the energy shells within each group. Each draw has exactly the required energy histogram. A calculation on all copies bounds how well any collective measurement can distinguish this family from the Gibbs state, even at positive inverse temperature.
+
+The [robustness result](science/banded-coherence.md#calibration-and-weak-long-range-coherence) allows histogram error up to $`K/n`$ in total variation for fixed $`K`$ and a fixed positive fraction of the retained purity inside the band. Exact stationarity saves a factor of order $`n^{1/4}`$ relative to unrestricted coherence.
 
 ## Read the science
 
@@ -44,27 +33,29 @@ Read the group without resolving its individual energy shells, then perform the 
 | Why can no joint measurement use fewer copies in order? | [Calibrated Haar lower bound](science/lower-bound.md) |
 | How does known eigenbasis access change the problem? | [The classical collision test](science/known-basis.md) |
 | How do finite temperature and the passive null affect the proof? | [Positive temperature](science/temperature.md) |
-| How wide may coherent energy groups be? | [Sharp coherence-width law](science/coherence-groups.md) |
+| What if coherent groups are given at infinite temperature? | [One-partition test and histogram restoration](science/coherence-groups.md) |
+| What if coherence crosses group boundaries? | [Band law, robust receiver and matching converse](science/banded-coherence.md) |
 | Which ingredients come from prior work? | [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib) |
 
 ## Learn the project
 
-The [educational bridge](learning/anchor-bridge.md) connects the anchor's measurement and state discrimination tools to passivity, permutation statistics, and the calibrated test. The [30 milestones](learning/milestones.md) follow the argument from the physical model through its sharp resource comparison. The [reading guide](llms.txt) gives shorter technical routes.
+The [educational bridge](learning/anchor-bridge.md) connects John Watrous’s measurement and state discrimination tools to passivity, permutation statistics, and the calibrated test. The [30 milestones](learning/milestones.md) follow the argument from the physical model through its sharp resource comparison. The [reading guide](llms.txt) gives shorter technical routes.
 
 ## Reproduce the finite checks
 
-From the repository root, run:
+Run these standard-library checks from the repository root with Python 3.10 or newer.
 
 ```bash
 python3 verification/verify_ergotropy.py
 python3 verification/verify_coherence_groups.py
+python3 verification/verify_banded_coherence.py
 ```
 
 See the [verification notes](verification/README.md) for the scope of the exact calculations.
 
 ## Scope
 
-The promise uses single-battery ergotropy under arbitrary cyclic unitary control and fixed $`t,w`$ as $`n`$ grows. States with strictly intermediate work are outside the test promise. Supplied battery copies are charged, and coherent measurement size and gate cost are separate resources. The stationary laws include fixed positive temperature and the known-basis model. The coherence-width law uses infinite temperature and exactly known nonoverlapping groups. All three use exact Gibbs shell probabilities and equal energy gaps; none prices the native implementation of a collective measurement.
+The promise uses single-battery ergotropy under arbitrary cyclic unitary control and fixed $`t,w`$ as $`n`$ grows. States with strictly intermediate work are outside the test promise. Supplied battery copies are charged, and coherent measurement size and gate cost are separate resources. The bandwidth and calibration parameters are supplied. The result concerns detection and leaves the control cost of extracting the work open.
 
 ## Purpose and contact
 

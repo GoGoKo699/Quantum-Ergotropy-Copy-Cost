@@ -1,6 +1,6 @@
 # Understanding map for the work-testing problem
 
-The first **13 milestones** build the physical promise, the statistical decision and the symmetry tools. The next **17 milestones** convert work into a measurement signal, derive a matching converse and compare the two measurement interfaces. This order follows the problem's dependencies from an individual spin to the full copy-complexity law.
+The first **13 milestones** build the physical promise, the statistical decision and the symmetry tools. The next **17 milestones** convert work into a measurement signal, derive a matching converse and reach the band law through the roles of basis information and energy coherence. This order follows the problem's dependencies from an individual spin to the full copy-complexity law.
 
 The single anchor is John Watrous's *The Theory of Quantum Information* (2018). The [anchor bridge](anchor-bridge.md) identifies the relevant sections and supplies a worked two-spin example. The science pages carry the exact assumptions, results and proofs.
 
@@ -10,7 +10,7 @@ The single anchor is John Watrous's *The Theory of Quantum Information* (2018). 
 | Background and preliminaries | [M07–M13](#m07-the-promise-test) | Copy costs, purity, symmetry and the operational problem |
 | Narrative and innovation | [M14–M18](#m14-work-implies-low-passive-energy) | The lower-energy spectrum and a collective test |
 | Narrative and innovation | [M19–M24](#m19-low-rank-states-with-thermal-energy-weights) | The calibrated hard family and the matching lower bound |
-| Narrative and innovation | [M25–M30](#m25-resolved-microstate-collisions) | The known-basis law, fixed-temperature extension and scientific synthesis |
+| Narrative and innovation | [M25–M30](#m25-resolved-microstate-collisions) | Known bases, offset windows, shared references and the band law |
 
 ## Phase I · Background and preliminaries
 
@@ -154,7 +154,7 @@ The single anchor is John Watrous's *The Theory of Quantum Information* (2018). 
 
 **Prerequisites.** M07 and M09–M11.
 
-**Conceptual connection.** This reduces the converse for arbitrary collective POVMs to a comparison of classical Schur-label distributions.
+**Conceptual connection.** For stationary batteries this reduces the converse for arbitrary collective POVMs to a comparison of classical Schur-label distributions.
 
 **Canonical sources.** [Collective lower bound](../science/lower-bound.md) and [Watrous 3.1.1, 7.1.2](https://cs.uwaterloo.ca/~watrous/TQI/).
 
@@ -162,7 +162,7 @@ The single anchor is John Watrous's *The Theory of Quantum Information* (2018). 
 
 **Central question.** Where can the distinguishing information reside?
 
-**Understanding target.** Combine stationarity, identical energy weights, passive placement and full collective access into one statement of the test. Identify multiplicity spaces as the carriers of information absent from the energy histogram.
+**Understanding target.** Combine stationarity, identical energy weights, passive placement and full collective access into one statement of the test. Identify the information within shells that the histogram leaves unresolved and the additional coherences possible when stationarity is relaxed.
 
 **Prerequisites.** M01–M12.
 
@@ -328,50 +328,50 @@ The single anchor is John Watrous's *The Theory of Quantum Information* (2018). 
 
 **Canonical sources.** [Known-basis comparison](../science/known-basis.md).
 
-### M27 Interpret the measurement separation
+### M27 Temperature and calibration error
 
-**Central question.** Which change produces the exponential separation?
+**Central question.** How can a test work when typical energy eigenvectors have very different Gibbs weights?
 
-**Understanding target.** Keep the Hamiltonian, calibrated probabilities, work threshold and error fixed while comparing the two measurement interfaces. Explain why the supplied diagonal basis removes the unknown orientations used in the collective converse.
+**Understanding target.** Retain the typical energy window and bound the lost probability. Use the ordering of passive eigenvalues across adjacent shells to control the entire null. Apply compression interlacing to the alternative, including coherent states. Explain why histogram error at most $`K/n`$ requires only a bounded shift in the clipping level.
 
-**Prerequisites.** M13 and M24–M26.
+**Prerequisites.** M04–M08, M14–M15 and M24.
 
-**Conceptual connection.** The separation compares specified state-access models. It measures complete battery copies.
+**Conceptual connection.** The retained region has a small null purity even when rare tails dominate the unfiltered purity.
 
-**Canonical sources.** [Science model](../science/model.md) and [Known-basis comparison](../science/known-basis.md).
+**Canonical sources.** [Positive temperature](../science/temperature.md) and [Compression](../science/banded-coherence.md#the-signal-survives-compression).
 
-### M28 Temperature and a typical energy window
+### M28 Crossing a window boundary
 
-**Central question.** Why can the fixed positive-temperature proof retain only a central window of energy sectors?
+**Central question.** How can a test find coherence without a known partition?
 
-**Understanding target.** Estimate the binomial weight lost outside the window. Relate this lost trace to the clipped-energy argument for a subnormalized state, and identify the near-central collision scale.
+**Understanding target.** Cover all pairs less than $`b`$ apart with two partitions of width $`2b`$ offset by $`b`$. Sum the squared norms of the retained blocks and bound the interval collision probability. Trace the test from two batches to one decision.
 
-**Prerequisites.** M04, M14–M18 and M24.
+**Prerequisites.** M16–M18, M24 and M27.
 
-**Conceptual connection.** The work and purity argument survives applying the known energy filter. This permits a useful null bound in the retained window across temperatures.
+**Conceptual connection.** One batch can lose the signal of a coherent pair that crosses its boundary. The other batch retains it. The same reasoning works when only a fixed fraction of the retained purity is in the band.
 
-**Canonical sources.** [Positive temperature](../science/temperature.md).
+**Canonical sources.** [Boundary example](anchor-bridge.md#a-pair-that-crosses-a-boundary) and [Two partitions](../science/banded-coherence.md#a-test-with-two-partitions).
 
-### M29 Bound the full passive null
+### M29 One rank budget across many shells
 
-**Central question.** How does the test control errors for calibrated passive states at positive temperature?
+**Central question.** How can a low-rank prior hide work while fixing every shell probability?
 
-**Understanding target.** Use decreasing spectral order across consecutive energy sectors to upper bound each retained passive eigenvalue by a preceding sector's mean eigenvalue. Recognize the special flat spectrum forced at infinite temperature.
+**Understanding target.** Superpose Haar vectors with the calibrated amplitudes and a common reference. Trace that reference and derive the rising factorial associated with each shell count. Explain why reordered shell strings can remain coherent. Use the positive upper bound and the nonuniform Schur likelihood to control the trace distance on all copies.
 
-**Prerequisites.** M03–M07, M18 and M28.
+**Prerequisites.** M09, M11–M12, M19–M23 and M27.
 
-**Conceptual connection.** The constructive test handles the whole passive class, while a Gibbs null already gives the converse.
+**Conceptual connection.** Sharing the reference limits the rank of a whole group. Averaging at fixed shell counts preserves information available to an arbitrary collective receiver.
 
-**Canonical sources.** [Science model](../science/model.md) and [Positive temperature](../science/temperature.md).
+**Canonical sources.** [Reference example](anchor-bridge.md#one-reference-for-several-shells), [Calibrated ensemble and converse](../science/banded-coherence.md#hiding-work-with-a-shared-reference) and [Watrous 7.1–7.2](https://cs.uwaterloo.ca/`watrous/TQI/TQI.7.pdf).
 
 ### M30 The complete work-testing result
 
-**Central question.** What can a fully calibrated experiment infer about stored work, at which cost?
+**Central question.** What determines the number of battery copies needed to detect extensive work?
 
-**Understanding target.** State the exact decision promise, the two stationary copy-complexity laws and the infinite-temperature grouped-coherence law. Explain why the energy histogram carries zero distinguishing information, how groupwise swaps find the work-implied signal, and why the hidden-subspace construction must restore finer shell calibration. Explain how filtering preserves rank and why the purification-overlap bound must be small on the complete tensor product, not merely on one battery.
+**Understanding target.** Combine the two-partition receiver and the shared-reference converse. Recover stationarity at width one and loss of the polynomial saving at the thermal width. Compare with the stationary known-basis law, specifying which hidden orientations the resolving basis removes. Distinguish exact calibration from the quantified tolerance and state which costs the test charges.
 
-**Prerequisites.** M13, M24 and M27–M29.
+**Prerequisites.** M13 and M24–M29.
 
-**Conceptual connection.** The result connects thermodynamic state counting, quantum spectral access and optimal statistical inference in one calibrated model. A supplied resolving basis and a promise of stationarity are different physical resources. The broader coherence-width result retains the same work promise but not the same statistical cost.
+**Conceptual connection.** Low-energy state counting sets the exponential scale. The energy spread, coherence width and available basis information determine how much spectral evidence the tester can recover from the supplied copies.
 
-**Canonical sources.** [Science model](../science/model.md), [Collective test](../science/collective-test.md), [Collective lower bound](../science/lower-bound.md), [Known-basis comparison](../science/known-basis.md), [Positive temperature](../science/temperature.md) and [Coherence-width law](../science/coherence-groups.md).
+**Canonical sources.** [Model](../science/model.md), [Band theorem](../science/banded-coherence.md), [Known groups](../science/coherence-groups.md), [Known basis](../science/known-basis.md) and [Finite checks](../verification/README.md).

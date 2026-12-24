@@ -1,9 +1,11 @@
 # Quantum Ergotropy Copy Cost
 
-> Sharp copy complexity for detecting extensive ergotropy in exactly energy-calibrated spin batteries, with a sharp extension from stationarity to coherent energy groups.
+> How many copies reveal extensive work when the energy histogram looks thermal? Coherence within an energy band of thermal width already costs as much as unrestricted coherence.
 
 ## Science
 
+- [Band theorem](science/banded-coherence.md) — Arbitrary bands at fixed temperature, two offset measurements, calibration tolerance and soft coherence bounds.
+- [Shared-reference converse](science/banded-coherence.md#hiding-work-with-a-shared-reference) — Exact shell weights, permutation moments with fixed shell counts and the many-copy trace bound.
 - [Model and theorems](science/model.md) — Single-battery ergotropy, passive null and exact Gibbs shell calibration.
 - [Collective upper bound](science/collective-test.md) — Passive-energy purity gap, equal-energy swap sum, variance and the Schur readout.
 - [Quantum lower bound](science/lower-bound.md) — Calibrated rank allocation, Schur–Weyl sufficiency and conditional Plancherel comparison.
@@ -18,4 +20,4 @@
 - [Thirty milestones](learning/milestones.md) — Prerequisites and proof narrative.
 - [Finite checks](verification/README.md) — Local reproduction and what each calculation establishes.
 
-The resource is supplied copies of one fixed unknown state. The measurement may be collective. Energy measurements report shell labels, while the stationary known-basis model reveals a resolving microstate within the shell. The coherence-width receiver reads only known groups to preserve their allowed internal coherence; the extension does not assume stationarity or claim the positive-temperature nonstationary law. Positive work below the promise threshold has no decision guarantee.
+The resource is supplied copies of one fixed unknown state. The measurement may be collective. Energy measurements report shell labels, while the stationary known-basis model reveals a resolving microstate within the shell. The known-group proof uses one partition at infinite temperature. The general band proof covers all fixed excitation probabilities up to one half and needs no known blocks. The robust extension allows total variation error up to a fixed constant divided by the spin count and uses purity within a retained energy region. Positive work below the promise threshold has no decision guarantee.
